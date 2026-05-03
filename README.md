@@ -12,8 +12,8 @@ An AI Assistant designed to provide real-time weather insights for Israel using 
 1. Get the repo
 
     ``` 
-    git clone
-    cd 
+    git clone https://github.com/naama-git/MCP-project-with-Playwright
+    cd MCP-project-with-Playwright
     ```
 
 2. Install Packages
